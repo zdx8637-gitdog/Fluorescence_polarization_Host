@@ -1,0 +1,16 @@
+{
+  "start_time": "2026-02-12 11:47:08",
+  "qml_load_success": true,
+  "window_visible": true,
+  "window_size_valid": true,
+  "window_width": 1280,
+  "window_height": 800,
+  "components_total": 0,
+  "components_ok": 0,
+  "components_warn": 0,
+  "components_fail": 0,
+  "errors": [],
+  "warnings": [],
+  "overall_status": "OK",
+  "end_time": "2026-02-12 11:47:08"
+}

@@ -1,0 +1,11 @@
+{
+    "serial": {
+        "default_baud_rate": 115200,
+        "timeout": 1.0,
+        "write_timeout": 1.0
+    },
+    "app": {
+        "name": "科研用上位机",
+        "version": "1.0.0"
+    }
+}

@@ -1,0 +1,26 @@
+# QML Components Library - Module Definition
+# Usage: import Components 1.0
+
+module Components
+singleton ComponentsTheme 1.0 ComponentsTheme.qml
+
+# Buttons
+Button 1.0 buttons/default_buttons.qml
+
+# Form Controls
+Select 1.0 select_dropdowns/default_select_dropdowns.qml
+Checkbox 1.0 checkboxes/default_checkboxes.qml
+RangeSlider 1.0 range_sliders/default_range_sliders.qml
+
+# Data Display
+Table 1.0 table/basic_table.qml
+
+# Navigation
+Tabs 1.0 tabs/radio_tabs_box_style.qml
+
+# Feedback
+StatusIndicator 1.0 status_indicators/ping_animation_status_indicators.qml
+
+# Layout
+Footer 1.0 foot/qt6_footer.qml
+SocialIcon 1.0 foot/SocialIcon.qml

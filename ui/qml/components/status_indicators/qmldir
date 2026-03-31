@@ -1,0 +1,2 @@
+module StatusIndicators
+PingAnimationStatusIndicators 1.0 ping_animation_status_indicators.qml
